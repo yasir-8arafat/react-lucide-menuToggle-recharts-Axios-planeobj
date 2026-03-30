@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "majorSubject": "Physics",
+        "subjects": {
+            "physics": 88,
+            "math": 82,
+            "chemistry": 79
+        }
+    },
+    {
+        "id": 2,
+        "name": "Brian Miller",
+        "majorSubject": "Mathematics",
+        "subjects": {
+            "physics": 76,
+            "math": 94,
+            "chemistry": 81
+        }
+    },
+    {
+        "id": 3,
+        "name": "Clara Zhang",
+        "majorSubject": "Chemistry",
+        "subjects": {
+            "physics": 85,
+            "math": 88,
+            "chemistry": 91
+        }
+    },
+    {
+        "id": 4,
+        "name": "David Kim",
+        "majorSubject": "Biology",
+        "subjects": {
+            "physics": 78,
+            "math": 84,
+            "biology": 92
+        }
+    },
+    {
+        "id": 5,
+        "name": "Emma Watson",
+        "majorSubject": "Computer Science",
+        "subjects": {
+            "physics": 90,
+            "math": 95,
+            "cs": 98
+        }
+    }
+]

@@ -1,0 +1,89 @@
+[
+    {
+        "id": 1,
+        "name": "Basic Pass",
+        "price": 29.99,
+        "billingPeriod": "monthly",
+        "description": "Perfect for beginners with basic gym access during off-peak hours",
+        "features": [
+            "Access to gym floor (9 AM - 5 PM)",
+            "Locker room access",
+            "Basic equipment only",
+            "1 free fitness assessment",
+            "Mobile app access"
+        ],
+        "contractLength": "month-to-month"
+    },
+    {
+        "id": 2,
+        "name": "Standard Membership",
+        "price": 49.99,
+        "billingPeriod": "monthly",
+        "description": "Our most popular plan with 24/7 access and group classes",
+        "features": [
+            "24/7 gym access",
+            "All equipment access",
+            "Group fitness classes (2 per week)",
+            "Locker room with towel service",
+            "Free parking",
+            "Nutrition guide (PDF)",
+            "Mobile app with workout plans"
+        ],
+        "contractLength": "3 months minimum"
+    },
+    {
+        "id": 3,
+        "name": "Premium Membership",
+        "price": 79.99,
+        "billingPeriod": "monthly",
+        "description": "Ultimate experience with personal training and unlimited classes",
+        "features": [
+            "24/7 gym access",
+            "All equipment access",
+            "Unlimited group classes",
+            "Sauna & steam room access",
+            "Towel & laundry service",
+            "Personal trainer (1 session/month)",
+            "Nutrition consultation (quarterly)",
+            "Guest pass (2 visits/month)",
+            "Priority equipment booking"
+        ],
+        "contractLength": "6 months minimum"
+    },
+    {
+        "id": 4,
+        "name": "Annual Pass",
+        "price": 599.99,
+        "billingPeriod": "yearly",
+        "description": "Best value with premium features and huge savings",
+        "features": [
+            "All Premium features",
+            "2 free personal training sessions/month",
+            "Free guest pass (4 visits/month)",
+            "Free protein shake (1/week)",
+            "Locker rental included",
+            "Early access to new classes",
+            "Annual fitness assessment",
+            "Discount on merchandise (15%)",
+            "Free parking reservation"
+        ],
+        "contractLength": "12 months",
+        "savingsAmount": 359.89
+    },
+    {
+        "id": 5,
+        "name": "Day Pass",
+        "price": 14.99,
+        "billingPeriod": "daily",
+        "description": "Flexible one-day access for travelers or trying out the gym",
+        "features": [
+            "Single day access (8 AM - 10 PM)",
+            "Basic equipment only",
+            "Locker room access",
+            "No contract commitment",
+            "Perfect for travelers",
+            "Can upgrade to membership same day"
+        ],
+        "contractLength": "no contract"
+    }
+]
